@@ -1,0 +1,14 @@
+# Raw inputs (see data/README.md)
+data/*
+!data/README.md
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*_cache/
+*_files/
+
+# OS
+.DS_Store
+Thumbs.db
